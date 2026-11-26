@@ -15,5 +15,4 @@ function mySqrt(number) {
 
 console.log(mySqrt(8));
 console.log(mySqrt(16));
-console.log(mySqrt(25));
-console.log(mySqrt(30));
+
